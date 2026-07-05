@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this survey, please cite it as below."
+title: "From Pixels to Policies: A Unified Survey of End-to-End Autonomous Driving Systems"
+authors:
+  - family-names: "Khan"
+    given-names: "Reeshad"
+    affiliation: "University of Arkansas"
+date-released: "2026-07-05"
+url: "https://arxiv.org/abs/XXXX.XXXXX"
+keywords:
+  - end-to-end autonomous driving
+  - BEV perception
+  - motion prediction
+  - planning
+  - world models
+  - vision-language-action models
+  - foundation models
